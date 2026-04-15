@@ -1,0 +1,48 @@
+h1{color: darkmagenta;
+    font-size: 64px;
+    text-align: center;
+
+}
+p{
+    color: darkorchid;
+    font-size: 35px;
+}
+#background{
+    background-color:navy
+}
+.container {
+    padding: 20px 130px 20px 130px;
+    margin:10px;
+
+}
+
+.videotext {
+    display: inline-block;
+    width: 560px; height: 100px;
+}
+
+.navbar ul{
+    display:inline-block;
+    width: 600;
+    height: 600;
+    list-style-type: none;
+    background-color:darkmagenta;
+    padding:0px;
+    margin:0px;
+    overflow:hidden
+}
+.navbar a{
+    color:white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+   background-color:darkorchid;
+}
+
+li {
+  float: left;
+}
